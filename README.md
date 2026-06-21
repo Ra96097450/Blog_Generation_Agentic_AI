@@ -246,7 +246,7 @@ For issues or questions:
 
 ## Authors
 
-Rajib Seakh
+Rajib Seakh ----->>>>
 Email id: rajibseakh89@gmail.com
 
 ## Acknowledgments
