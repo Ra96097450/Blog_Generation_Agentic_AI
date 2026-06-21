@@ -246,7 +246,8 @@ For issues or questions:
 
 ## Authors
 
-Your Name or Organization
+Rajib Seakh
+Email id: rajibseakh89@gmail.com
 
 ## Acknowledgments
 
