@@ -14,12 +14,11 @@ An AI-powered blog generation service built with **LangGraph** and **Groq LLM**.
 ## Project Structure
 
 ```
-blog-generation-project/
+BLOG_GENERATION_AGENTIC_AI/
 ├── app.py                      # FastAPI application entry point
 ├── main.py                     # CLI entry point
 ├── payload.json                # Example request payload
 ├── pyproject.toml              # Project configuration and dependencies
-├── requirements.txt            # Python dependencies
 ├── README.md                   # This file
 └── src/
     ├── graphs/
@@ -41,22 +40,18 @@ blog-generation-project/
 ### Prerequisites
 - Python 3.13+
 - Groq API Key
+- `uv` package manager ([install uv](https://docs.astral.sh/uv/getting-started/installation/))
 
 ### Setup
 
 1. **Clone or extract the project**
    ```bash
-   cd blog-generation-project
+   cd BLOG_GENERATION_AGENTIC_AI
    ```
 
-2. **Install dependencies**
+2. **Install dependencies using uv**
    ```bash
-   pip install -r requirements.txt
-   ```
-
-   Or using the pyproject.toml:
-   ```bash
-   pip install .
+   uv sync
    ```
 
 3. **Set up environment variables**
@@ -70,10 +65,10 @@ blog-generation-project/
 
 ### API Server
 
-Start the FastAPI server:
+Start the FastAPI server using uv:
 
 ```bash
-python app.py
+uv run python app.py
 ```
 
 The server will run at `http://0.0.0.0:8000`
@@ -175,7 +170,7 @@ See `pyproject.toml` for the complete list. Key dependencies:
 ### Run with Auto-Reload
 
 ```bash
-python app.py
+uv run python app.py
 ```
 
 The server runs with `reload=True` by default for development.
@@ -183,7 +178,7 @@ The server runs with `reload=True` by default for development.
 ### CLI Usage
 
 ```bash
-python main.py
+uv run python main.py
 ```
 
 ## Extending the Project
